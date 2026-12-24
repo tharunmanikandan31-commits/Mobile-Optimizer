@@ -1,0 +1,3 @@
+-keep class com.perfcheck.pro.UserService { *; }
+-keep class com.perfcheck.pro.IUserService { *; }
+-keepclassmembers class com.perfcheck.pro.NativeBridge { @android.webkit.JavascriptInterface <methods>; }
